@@ -156,5 +156,24 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "not-recorded"
+    },
+    "ijn-performance-report-2023-2025": {
+        "title": "IJN Performance Report 2023-2025",
+        "subtitle": "",
+        "category": "annual-report",
+        "year": 2026,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/IJNPR_2023-2025_Final-compressed.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-ijn-performance-report-2023-2025-1796206121.jpg",
+        "topics": [],
+        "keywords": [],
+        "related_books": [],
+        "featured": false,
+        "description": "",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "not-recorded"
     }
 }
