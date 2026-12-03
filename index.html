@@ -2,6 +2,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  
+<script>
+  // Open the catalogue when no publication is selected.
+  // Preserve all existing publication-specific reader links.
+  if (!new URLSearchParams(window.location.search).get('book')) {
+    window.location.replace('library.html');
+  }
+</script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
