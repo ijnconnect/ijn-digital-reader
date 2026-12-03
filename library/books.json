@@ -479,5 +479,24 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "not-recorded"
+    },
+    "heartbeat-ed17": {
+        "title": "Heartbeat Ed17",
+        "subtitle": "",
+        "category": "heartbeat",
+        "year": 2026,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/Heartbeat-Ed17.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-heartbeat-ed17-1796296978.jpg",
+        "topics": [],
+        "keywords": [],
+        "related_books": [],
+        "featured": false,
+        "description": "",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "not-recorded"
     }
 }
