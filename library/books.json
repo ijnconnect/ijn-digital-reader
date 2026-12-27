@@ -595,5 +595,33 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "not-recorded"
+    },
+    "ijn-performance-highlights-2020": {
+        "title": "IJN Performance Highlights 2020",
+        "subtitle": "",
+        "category": "annual-report",
+        "year": 2020,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/IJN-Performance-Highlights-2020.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-ijn-performance-highlights-2020-1798412088.jpg",
+        "topics": [],
+        "keywords": [
+            "IJN",
+            "annual report",
+            "performance report",
+            "Pulse of the Nation",
+            "patient statistics",
+            "specialist services",
+            "research",
+            "2020"
+        ],
+        "related_books": [],
+        "featured": false,
+        "description": "",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "en",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "not-recorded"
     }
 }
