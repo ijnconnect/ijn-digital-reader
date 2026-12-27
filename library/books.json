@@ -652,5 +652,33 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "not-recorded"
+    },
+    "ijn-annual-report-2014": {
+        "title": "IJN Annual Report 2014",
+        "subtitle": "",
+        "category": "annual-report",
+        "year": 2014,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/IJN-Annual-Report-2014.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-ijn-annual-report-2014-1798412115.jpg",
+        "topics": [],
+        "keywords": [
+            "IJN",
+            "annual report",
+            "performance report",
+            "clinical milestones",
+            "cardiology",
+            "quality",
+            "research",
+            "2014"
+        ],
+        "related_books": [],
+        "featured": false,
+        "description": "",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "en",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "not-recorded"
     }
 }
