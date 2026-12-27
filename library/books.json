@@ -567,5 +567,33 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "requires-update"
+    },
+    "ijn-annual-report-2016": {
+        "title": "IJN Annual Report 2016",
+        "subtitle": "",
+        "category": "annual-report",
+        "year": 2016,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/IJN-Annual-Report-2016.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-ijn-annual-report-2016-1798412081.jpg",
+        "topics": [],
+        "keywords": [
+            "IJN",
+            "annual report",
+            "performance report",
+            "specialist heart care",
+            "community health",
+            "research",
+            "quality",
+            "2016"
+        ],
+        "related_books": [],
+        "featured": false,
+        "description": "",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "en",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "not-recorded"
     }
 }
