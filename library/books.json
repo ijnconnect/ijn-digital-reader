@@ -623,5 +623,34 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "not-recorded"
+    },
+    "ijn-performance-report-2021-2022": {
+        "title": "IJN Performance Report 2021–2022",
+        "subtitle": "",
+        "category": "annual-report",
+        "year": 2022,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/IJN-Performance-Report-2021-2022.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-ijn-performance-report-2021-2022-1798412094.jpg",
+        "topics": [],
+        "keywords": [
+            "IJN",
+            "annual report",
+            "performance report",
+            "quality and safety",
+            "clinical outcomes",
+            "patient-centred care",
+            "pandemic",
+            "2021",
+            "2022"
+        ],
+        "related_books": [],
+        "featured": false,
+        "description": "",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "en",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "not-recorded"
     }
 }
