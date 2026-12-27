@@ -535,5 +535,37 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "requires-update"
+    },
+    "ijn-patient-handbook-bm": {
+        "title": "IJN Patient Handbook (Bahasa Melayu)",
+        "subtitle": "Bahasa Melayu edition",
+        "category": "handbook",
+        "year": 2024,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/IJN-Patient-Handbook-BM_FA.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-ijn-patient-handbook-bm-1798383623.jpg",
+        "topics": [
+            "patient-safety"
+        ],
+        "keywords": [
+            "patient handbook",
+            "buku panduan pesakit",
+            "waktu melawat",
+            "kemasukan",
+            "discaj",
+            "keselamatan pesakit",
+            "hospital guide",
+            "visiting hours",
+            "admission",
+            "patient safety"
+        ],
+        "related_books": [],
+        "featured": false,
+        "description": "The official Bahasa Melayu edition of the IJN Patient Handbook covers preparing for your hospital visit, admission, ward information, patient care and discharge. Visiting hours in this PDF may be outdated; please refer to the current schedule at https://www.ijn.com.my/visiting-hours/.",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "ms",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "requires-update"
     }
 }
