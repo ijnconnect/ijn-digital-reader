@@ -504,5 +504,36 @@
         "last_reviewed": "",
         "next_review": "",
         "approval_status": "not-recorded"
+    },
+    "ijn-patient-handbook-en": {
+        "title": "IJN Patient Handbook (English)",
+        "subtitle": "English edition",
+        "category": "handbook",
+        "year": 2024,
+        "pdf": "https://www.ijn.com.my/wp-content/uploads/2026/12/IJN-Patient-Handbook_FA.pdf",
+        "cover": "https://www.ijn.com.my/wp-content/uploads/2026/12/ijn-cover-ijn-patient-handbook-en-1798383261.jpg",
+        "topics": [
+            "patient-safety"
+        ],
+        "keywords": [
+            "patient handbook",
+            "visiting hours",
+            "admission",
+            "discharge",
+            "patient safety",
+            "hospital guide",
+            "patient care",
+            "appointments",
+            "ward information"
+        ],
+        "related_books": [],
+        "featured": false,
+        "description": "The official English-language IJN Patient Handbook covers preparing for your hospital visit, admission, ward information, patient care and discharge. Visiting hours in this PDF may be outdated; please refer to the current schedule at https://www.ijn.com.my/visiting-hours/.",
+        "clinical_owner": "",
+        "document_version": "",
+        "document_language": "en",
+        "last_reviewed": "",
+        "next_review": "",
+        "approval_status": "requires-update"
     }
 }
